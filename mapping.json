@@ -1,0 +1,134 @@
+{
+  "_comment": "Реестр PDF greenvalley.by: short_id Битрикс24 -> постоянный путь на docs. Для новой модели добавьте запись и запустите ./optimize_pdf.sh. Имя файла — вечная ссылка: при новой ревизии брошюры заменяйте файл с тем же именем.",
+  "source_dir": "../gv-pdf-inventory/dl",
+  "source_ext": ".bin",
+  "inventory_json": "../greenvalley-pdfs.json",
+  "files": [
+    {
+      "short_id": "oG6kc9vCd0nZm9MAy2BB",
+      "model": "LiGrip SE RTK",
+      "line": "ligrip",
+      "path": "hardware/ligrip/ligrip-se-rtk-ru.pdf"
+    },
+    {
+      "short_id": "Tx008YQuenYxYiIUmvNi",
+      "model": "LiGrip O2 Lite",
+      "line": "ligrip",
+      "path": "hardware/ligrip/ligrip-o2-lite-ru.pdf"
+    },
+    {
+      "short_id": "trtsze48HkvjkWXTg6eR",
+      "model": "LiGrip O2",
+      "line": "ligrip",
+      "path": "hardware/ligrip/ligrip-o2-ru.pdf"
+    },
+    {
+      "short_id": "YFSdTlgEm9oVjbUdPdEK",
+      "model": "LiGrip O2 Pro",
+      "line": "ligrip",
+      "path": "hardware/ligrip/ligrip-o2-pro-ru.pdf"
+    },
+    {
+      "short_id": "G7Mv3GMsVmVHAe317emt",
+      "model": "LiRTK",
+      "line": "lirtk",
+      "path": "hardware/lirtk/lirtk-ru.pdf"
+    },
+    {
+      "short_id": "wlQTYK8R4jpCYbCMOtME",
+      "model": "LiCam",
+      "line": "licam",
+      "path": "hardware/licam/licam-ru.pdf"
+    },
+    {
+      "short_id": "H117zn4si3Xtz9IBN2tt",
+      "model": "LiAir Xmini",
+      "line": "liair",
+      "path": "hardware/liair/liair-xmini-ru.pdf"
+    },
+    {
+      "short_id": "akT13wtr4BvmuJfJON81",
+      "model": "LiAir X4 Plus",
+      "line": "liair",
+      "path": "hardware/liair/liair-x4-plus-ru.pdf"
+    },
+    {
+      "short_id": "LOSQx6ecQyFiv397BJhp",
+      "model": "LiAir H600",
+      "line": "liair",
+      "path": "hardware/liair/liair-h600-ru.pdf"
+    },
+    {
+      "short_id": "E587t2XGKJZzqXM0dTKv",
+      "model": "LiAir H600 Pro",
+      "line": "liair",
+      "path": "hardware/liair/liair-h600-pro-ru.pdf"
+    },
+    {
+      "short_id": "qqbY6JN6vmhZOcJI4lUr",
+      "model": "LiAir H800",
+      "line": "liair",
+      "path": "hardware/liair/liair-h800-ru.pdf"
+    },
+    {
+      "short_id": "gac8a6zFuxueQq18zT8a",
+      "model": "LiMobile M2",
+      "line": "limobile",
+      "path": "hardware/limobile/limobile-m2-ru.pdf"
+    },
+    {
+      "short_id": "DloczvtyL6yQz3gCn8q6",
+      "model": "LiMobile M2 Lite",
+      "line": "limobile",
+      "path": "hardware/limobile/limobile-m2-lite-ru.pdf"
+    },
+    {
+      "short_id": "pOGJZuNvRhGmAAvfWzvy",
+      "model": "LiMobile M2 Pro",
+      "line": "limobile",
+      "path": "hardware/limobile/limobile-m2-pro-ru.pdf"
+    },
+    {
+      "short_id": "9pJV2kZH063rY1mQQXlz",
+      "model": "LiMobile M2 Ultra",
+      "line": "limobile",
+      "path": "hardware/limobile/limobile-m2-ultra-ru.pdf"
+    },
+    {
+      "short_id": "aH32mKiFfiS8yYeeR20B",
+      "model": "LiDAR360MLS",
+      "line": "lidar360",
+      "path": "software/lidar360/lidar360mls-ru.pdf"
+    },
+    {
+      "short_id": "1Mwt32157mZYXybUkp2c",
+      "model": "LiDAR360",
+      "line": "lidar360",
+      "path": "software/lidar360/lidar360-ru.pdf"
+    },
+    {
+      "short_id": "4FfSuUTyVc6vT4tE0qDC",
+      "model": "LiPowerline",
+      "line": "lipowerline",
+      "path": "software/lipowerline/lipowerline-ru.pdf"
+    }
+  ],
+  "broken_links": [
+    {
+      "short_id": "pbH9V3iSfMSBrihYff0T",
+      "url": "https://bitrix24public.com/copterby.bitrix24.by/doc/pbH9V3iSfMSBrihYff0T",
+      "page": "https://greenvalley.by/software/",
+      "block": "b5474",
+      "context": "слово «LiPowerline» в тексте описания карточки",
+      "maps_to": "software/lipowerline/lipowerline-ru.pdf"
+    },
+    {
+      "short_id": "cXPEIvHwHRC6tIHvNfd3",
+      "url": "https://bitrix24public.com/copterby.bitrix24.by/doc/cXPEIvHwHRC6tIHvNfd3",
+      "page": "https://greenvalley.by/software/",
+      "block": "b5474",
+      "context": "слово «LiPowerline» в тексте описания карточки",
+      "maps_to": "software/lipowerline/lipowerline-ru.pdf"
+    }
+  ]
+}
