@@ -3,90 +3,376 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Документация GreenValley International — greenvalley.by</title>
-<meta name="description" content="Техническая документация и брошюры GreenValley International на русском языке: оборудование LiGrip, LiRTK, LiCam, LiAir, LiMobile и ПО LiDAR360, LiPowerline.">
+<title>Центр загрузок GreenValley Belarus — документация и примеры данных</title>
+<meta name="description" content="Центр загрузок GreenValley Belarus: брошюры PDF на русском языке и примеры данных LiGrip, LiRTK, LiCam, LiAir, LiMobile и ПО LiDAR360, LiDAR360MLS, LiPowerline.">
+<link rel="canonical" href="https://docs.greenvalley.by/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#047857">
+<meta name="theme-color" content="#02a0b3">
 <style>
-:root{--green:#047857;--green-dark:#065f46;--bg:#f6f8f7;--card:#fff;--text:#1f2937;--muted:#6b7280;--line:#e5e7eb;--red:#dc2626}
+:root{--accent:#02a0b3;--accent-dark:#017a89;--accent-soft:#e6f6f8;--bg:#f5f8f9;--card:#fff;--text:#1b2733;--muted:#5b6b78;--line:#dfe7ea;--shadow:0 1px 2px rgba(16,42,51,.06),0 4px 14px rgba(16,42,51,.05)}
 *{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
-header{background:linear-gradient(135deg,var(--green),var(--green-dark));color:#fff;padding:28px 16px 26px}
-.wrap{max-width:960px;margin:0 auto}
-.brand{display:flex;align-items:center;gap:12px}
-.brand img{width:40px;height:40px;border-radius:9px;background:#fff3}
-h1{font-size:1.55rem;margin:0}
-.lead{margin:10px 0 0;opacity:.92;max-width:680px}
-nav.top{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
-nav.top a{color:#fff;text-decoration:none;border:1px solid #ffffff66;border-radius:999px;padding:4px 12px;font-size:.92rem}
-nav.top a:hover{background:#ffffff22}
-main{padding:20px 16px 40px}
-section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px;margin:0 0 18px}
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
-h2{margin:0;font-size:1.25rem;color:var(--green-dark)}
-.count{color:var(--muted);font-size:.9rem;white-space:nowrap}
-.sub{margin:4px 0 8px;color:var(--muted);font-size:.95rem}
-h3{margin:14px 0 6px;font-size:1rem;color:var(--text)}
-ul.docs{list-style:none;margin:0;padding:0}
-ul.docs li a{display:flex;align-items:center;gap:12px;padding:10px 8px;border-top:1px solid var(--line);color:var(--text);text-decoration:none;border-radius:8px}
-ul.docs li a:hover{background:#ecfdf5}
-.badge{flex:none;background:var(--red);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.04em;border-radius:5px;padding:3px 6px}
-.name{flex:1;font-weight:600}
-.meta{color:var(--muted);font-size:.88rem;white-space:nowrap}
-footer{padding:0 16px 30px;color:var(--muted);font-size:.88rem}
-footer a{color:var(--green-dark)}
-@media (max-width:520px){
-  h1{font-size:1.3rem}
-  section{padding:14px 12px 6px}
-  ul.docs li a{gap:9px;padding:10px 4px}
-  .meta{font-size:.8rem}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;-webkit-text-size-adjust:100%}
+a{color:var(--accent-dark)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+header.site{background:linear-gradient(135deg,#02a0b3 0%,#017a89 100%);color:#fff;padding:26px 0 28px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:46px;height:46px;border-radius:11px;background:#ffffff26;flex:none}
+h1{font-size:1.7rem;line-height:1.2;margin:0;font-weight:700}
+.brand .sub{margin:3px 0 0;opacity:.92;font-size:.98rem}
+.lead{margin:14px 0 0;max-width:760px;opacity:.95}
+nav.top{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+nav.top a{color:#fff;text-decoration:none;border:1px solid #ffffff80;border-radius:999px;padding:5px 14px;font-size:.93rem;background:#ffffff14}
+nav.top a:hover,nav.top a:focus-visible{background:#ffffff33}
+.toolbar{position:sticky;top:0;z-index:20;background:#f5f8f9ee;backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line);padding:12px 0}
+.search{position:relative}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search input{width:100%;font:inherit;font-size:1rem;padding:11px 14px 11px 44px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--text);outline:none}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px #02a0b333}
+.chips{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+.chip{flex:none;font:inherit;font-size:.92rem;border:1px solid var(--line);background:#fff;color:var(--text);border-radius:999px;padding:6px 13px;cursor:pointer}
+.chip:hover{border-color:var(--accent)}
+.chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip-n{opacity:.75;font-size:.85em;margin-left:2px}
+.counter{margin:8px 0 0;color:var(--muted);font-size:.9rem}
+main{padding:20px 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;scroll-margin-top:160px;transition:box-shadow .25s,border-color .25s}
+.card[hidden]{display:none}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tag{font-size:.76rem;font-weight:600;letter-spacing:.02em;border-radius:999px;padding:3px 10px;background:var(--accent-soft);color:var(--accent-dark)}
+.anchor{font-size:.8rem;color:var(--muted);text-decoration:none}
+.anchor:hover{color:var(--accent-dark);text-decoration:underline}
+.card-title{margin:10px 0 6px;font-size:1.22rem;line-height:1.25}
+.card-desc{margin:0 0 14px;color:#3c4b57;font-size:.95rem;flex:1}
+.card-actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:.93rem;font-weight:600;border-radius:10px;padding:9px 13px;text-decoration:none;cursor:pointer;border:1px solid transparent;line-height:1.2}
+.btn svg{flex:none}
+.btn-meta{font-weight:500;font-size:.82rem;opacity:.85;white-space:nowrap}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-dark)}
+.btn-outline{background:#fff;color:var(--accent-dark);border-color:var(--accent)}
+.btn-outline:hover{background:var(--accent-soft)}
+.btn-ghost{background:#f1f4f5;color:#33424e;border-color:var(--line)}
+.btn-ghost:hover{background:#e6ebed}
+.btn:focus-visible,.chip:focus-visible{outline:3px solid #02a0b366;outline-offset:2px}
+.card:target,.card.hl{border-color:var(--accent);box-shadow:0 0 0 4px #02a0b340,var(--shadow);animation:pulse 2.4s ease-out 1}
+@keyframes pulse{0%{background:#d4f1f5}100%{background:#fff}}
+.empty{display:none;text-align:center;color:var(--muted);padding:40px 10px}
+.empty.show{display:block}
+.samples{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}
+.samples h2{margin:0 0 6px;font-size:1.2rem;color:var(--accent-dark)}
+.samples p{margin:0 0 10px;color:#3c4b57}
+.samples ul{margin:0 0 12px;padding-left:20px}
+footer.site{background:#0f2a31;color:#c9d6da;padding:28px 0 30px;font-size:.93rem}
+footer.site a{color:#7fd8e3}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+footer h2{font-size:1rem;margin:0 0 8px;color:#fff}
+footer p{margin:0 0 4px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#0f2a31;color:#fff;padding:10px 18px;border-radius:999px;font-size:.95rem;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:560px){
+  html{scroll-padding-top:190px}
+  h1{font-size:1.35rem}
+  .brand img{width:40px;height:40px}
+  .grid{grid-template-columns:1fr}
+  .card{padding:15px}
+  .btn{flex:1 1 auto;justify-content:center}
 }
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}.card:target,.card.hl{animation:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <div class="brand"><img src="/favicon.svg" alt="" width="40" height="40"><h1>Документация GreenValley International</h1></div>
-  <p class="lead">Брошюры и технические описания оборудования и программного обеспечения на русском языке. Все файлы оптимизированы для быстрой загрузки.</p>
-  <nav class="top"><a href="#hardware">Оборудование</a><a href="#software">Программное обеспечение</a><a href="https://greenvalley.by/">greenvalley.by</a></nav>
+<header class="site"><div class="wrap">
+  <div class="brand">
+    <img src="/favicon.svg" alt="" width="46" height="46">
+    <div><h1>Центр загрузок GreenValley Belarus</h1><p class="sub">Документация и примеры данных GreenValley International</p></div>
+  </div>
+  <p class="lead">Брошюры и технические описания оборудования и программного обеспечения на русском языке, а также примеры данных. Все PDF оптимизированы для быстрой загрузки.</p>
+  <nav class="top" aria-label="Основные ссылки">
+    <a href="https://greenvalley.by/">greenvalley.by</a>
+    <a href="https://copter.by/">copter.by</a>
+    <a href="https://greenvalley.by/hardware/">Оборудование</a>
+    <a href="https://greenvalley.by/software/">Программное обеспечение</a>
+    <a href="https://drive.google.com/drive/folders/15qsYtXEiP8K9MveterjAUquBPC2cAZKI?usp=drive_link" target="_blank" rel="noopener">Пример данных (Google Drive)</a>
+  </nav>
 </div></header>
+
+<div class="toolbar"><div class="wrap">
+  <div class="search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><label for="q" hidden>Поиск по модели</label><input id="q" type="search" placeholder="Поиск по названию модели, например LiAir H600 или LiDAR360" autocomplete="off"></div>
+  <div class="chips" role="group" aria-label="Фильтр по категориям"><button type="button" class="chip active" data-filter="all" aria-pressed="true">Все <span class="chip-n">18</span></button><button type="button" class="chip" data-filter="handheld" aria-pressed="false">Ручные сканеры <span class="chip-n">5</span></button><button type="button" class="chip" data-filter="camera3dgs" aria-pressed="false">Камеры 3DGS <span class="chip-n">1</span></button><button type="button" class="chip" data-filter="uav" aria-pressed="false">БПЛА LiDAR <span class="chip-n">5</span></button><button type="button" class="chip" data-filter="mobile" aria-pressed="false">Мобильные <span class="chip-n">4</span></button><button type="button" class="chip" data-filter="software" aria-pressed="false">ПО <span class="chip-n">3</span></button></div>
+  <p class="counter" id="counter" aria-live="polite">Моделей: 18 · PDF: 18 (20,1 МБ) · ссылок на примеры данных по моделям: 2</p>
+</div></div>
+
 <main class="wrap">
-<section id="hardware"><div class="sec-head"><h2>Оборудование</h2><span class="count">15 PDF</span></div><p class="sub">Мобильные, воздушные и наземные лазерные сканеры, GNSS-приёмники и камеры.</p>
-<h3>LiGrip</h3><ul class="docs">
-<li><a href="/hardware/ligrip/ligrip-se-rtk-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiGrip SE RTK</span><span class="meta">1,4 МБ · 7 стр.</span></a></li>
-<li><a href="/hardware/ligrip/ligrip-o2-lite-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiGrip O2 Lite</span><span class="meta">1,2 МБ · 12 стр.</span></a></li>
-<li><a href="/hardware/ligrip/ligrip-o2-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiGrip O2</span><span class="meta">219 КБ · 2 стр.</span></a></li>
-<li><a href="/hardware/ligrip/ligrip-o2-pro-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiGrip O2 Pro</span><span class="meta">908 КБ · 12 стр.</span></a></li>
-</ul>
-<h3>LiRTK</h3><ul class="docs">
-<li><a href="/hardware/lirtk/lirtk-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiRTK</span><span class="meta">1,3 МБ · 8 стр.</span></a></li>
-</ul>
-<h3>LiCam</h3><ul class="docs">
-<li><a href="/hardware/licam/licam-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiCam</span><span class="meta">1,5 МБ · 8 стр.</span></a></li>
-</ul>
-<h3>LiAir</h3><ul class="docs">
-<li><a href="/hardware/liair/liair-xmini-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiAir Xmini</span><span class="meta">121 КБ · 1 стр.</span></a></li>
-<li><a href="/hardware/liair/liair-x4-plus-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiAir X4 Plus</span><span class="meta">81 КБ · 2 стр.</span></a></li>
-<li><a href="/hardware/liair/liair-h600-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiAir H600</span><span class="meta">197 КБ · 2 стр.</span></a></li>
-<li><a href="/hardware/liair/liair-h600-pro-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiAir H600 Pro</span><span class="meta">155 КБ · 2 стр.</span></a></li>
-<li><a href="/hardware/liair/liair-h800-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiAir H800</span><span class="meta">331 КБ · 2 стр.</span></a></li>
-</ul>
-<h3>LiMobile</h3><ul class="docs">
-<li><a href="/hardware/limobile/limobile-m2-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiMobile M2</span><span class="meta">107 КБ · 2 стр.</span></a></li>
-<li><a href="/hardware/limobile/limobile-m2-lite-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiMobile M2 Lite</span><span class="meta">80 КБ · 2 стр.</span></a></li>
-<li><a href="/hardware/limobile/limobile-m2-pro-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiMobile M2 Pro</span><span class="meta">136 КБ · 2 стр.</span></a></li>
-<li><a href="/hardware/limobile/limobile-m2-ultra-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiMobile M2 Ultra</span><span class="meta">116 КБ · 2 стр.</span></a></li>
-</ul></section>
-<section id="software"><div class="sec-head"><h2>Программное обеспечение</h2><span class="count">3 PDF</span></div><p class="sub">Обработка облаков точек и данных лазерного сканирования.</p>
-<h3>LiDAR360</h3><ul class="docs">
-<li><a href="/software/lidar360/lidar360mls-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiDAR360MLS</span><span class="meta">8,4 МБ · 36 стр.</span></a></li>
-<li><a href="/software/lidar360/lidar360-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiDAR360</span><span class="meta">3,7 МБ · 9 стр.</span></a></li>
-</ul>
-<h3>LiPowerline</h3><ul class="docs">
-<li><a href="/software/lipowerline/lipowerline-ru.pdf" target="_blank" rel="noopener"><span class="badge" aria-hidden="true">PDF</span><span class="name">LiPowerline</span><span class="meta">202 КБ · 2 стр.</span></a></li>
-</ul></section>
+  <div class="grid" id="grid">
+<article class="card" id="ligrip-se-rtk" data-cat="handheld" data-search="ligrip se rtk ligrip ручные сканеры ручные лазерные slam-сканеры серии ligrip 200 000 точек/сек · 70 м · slam+rtk-slam+ppk-slam · 2 панорамные камеры · в руке, на рюкзаке, на автомобиле ligrip-se-rtk">
+  <div class="card-top"><span class="tag tag-handheld">Ручные сканеры</span><a class="anchor" href="#ligrip-se-rtk" aria-label="Ссылка на LiGrip SE RTK">#ligrip-se-rtk</a></div>
+  <h3 class="card-title">LiGrip SE RTK</h3>
+  <p class="card-desc">200 000 точек/сек · 70 м · SLAM+RTK-SLAM+PPK-SLAM · 2 панорамные камеры · в руке, на рюкзаке, на автомобиле</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/ligrip/ligrip-se-rtk-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">1,4 МБ · 7 стр.</span></a>
+    <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1vUZB1MjTmS8w0YZo0fOc8GExlDONgit3" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Пример данных</span><span class="btn-meta">Google Drive</span></a>
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#ligrip-se-rtk" aria-label="Скопировать ссылку на LiGrip SE RTK"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="ligrip-o2-lite" data-cat="handheld" data-search="ligrip o2 lite ligrip ручные сканеры ручные лазерные slam-сканеры серии ligrip 200 000 точек/сек · 70 м · slam+rtk-slam+ppk-slam+mlf-slam · 2 панорамные + 2 vslam камеры · в руке, на рюкзаке, на автомобиле ligrip-o2-lite">
+  <div class="card-top"><span class="tag tag-handheld">Ручные сканеры</span><a class="anchor" href="#ligrip-o2-lite" aria-label="Ссылка на LiGrip O2 Lite">#ligrip-o2-lite</a></div>
+  <h3 class="card-title">LiGrip O2 Lite</h3>
+  <p class="card-desc">200 000 точек/сек · 70 м · SLAM+RTK-SLAM+PPK-SLAM+MLF-SLAM · 2 панорамные + 2 VSLAM камеры · в руке, на рюкзаке, на автомобиле</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/ligrip/ligrip-o2-lite-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">1,2 МБ · 12 стр.</span></a>
+    <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1LKmrGFVkc0GyrGCfV92UuQzWb2ndGP5T" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Пример данных</span><span class="btn-meta">Google Drive</span></a>
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#ligrip-o2-lite" aria-label="Скопировать ссылку на LiGrip O2 Lite"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="ligrip-o2" data-cat="handheld" data-search="ligrip o2 ligrip ручные сканеры ручные лазерные slam-сканеры серии ligrip 320 000 – 640 000 точек/сек* · 120 – 300 м* · slam+rtk-slam+ppk-slam+mlf-slam · 3 панорамные + 2 vslam камеры · в руке, на рюкзаке, на автомобиле, на бла (*зависит от сенсора) ligrip-o2">
+  <div class="card-top"><span class="tag tag-handheld">Ручные сканеры</span><a class="anchor" href="#ligrip-o2" aria-label="Ссылка на LiGrip O2">#ligrip-o2</a></div>
+  <h3 class="card-title">LiGrip O2</h3>
+  <p class="card-desc">320 000 – 640 000 точек/сек* · 120 – 300 м* · SLAM+RTK-SLAM+PPK-SLAM+MLF-SLAM · 3 панорамные + 2 VSLAM камеры · в руке, на рюкзаке, на автомобиле, на БЛА (*зависит от сенсора)</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/ligrip/ligrip-o2-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">219 КБ · 2 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#ligrip-o2" aria-label="Скопировать ссылку на LiGrip O2"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="ligrip-o2-pro" data-cat="handheld" data-search="ligrip o2 pro ligrip ручные сканеры ручные лазерные slam-сканеры серии ligrip 640 000 точек/сек · 300 м · slam+rtk-slam+ppk-slam+mlf-slam · 3 панорамные камеры · в руке, на рюкзаке, на автомобиле, на бла ligrip-o2-pro">
+  <div class="card-top"><span class="tag tag-handheld">Ручные сканеры</span><a class="anchor" href="#ligrip-o2-pro" aria-label="Ссылка на LiGrip O2 Pro">#ligrip-o2-pro</a></div>
+  <h3 class="card-title">LiGrip O2 Pro</h3>
+  <p class="card-desc">640 000 точек/сек · 300 м · SLAM+RTK-SLAM+PPK-SLAM+MLF-SLAM · 3 панорамные камеры · в руке, на рюкзаке, на автомобиле, на БЛА</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/ligrip/ligrip-o2-pro-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">908 КБ · 12 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#ligrip-o2-pro" aria-label="Скопировать ссылку на LiGrip O2 Pro"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="lirtk" data-cat="handheld" data-search="lirtk ligrip ручные сканеры ручные лазерные slam-сканеры серии ligrip 200 000 точек/сек · 70 м · rtk + slam-fix: ±5 см без gnss в радиусе 30 м · фронтальная, 2 боковые, нижняя камеры · на вехе, наклон до 60° lirtk">
+  <div class="card-top"><span class="tag tag-handheld">Ручные сканеры</span><a class="anchor" href="#lirtk" aria-label="Ссылка на LiRTK">#lirtk</a></div>
+  <h3 class="card-title">LiRTK</h3>
+  <p class="card-desc">200 000 точек/сек · 70 м · RTK + SLAM-Fix: ±5 см без GNSS в радиусе 30 м · фронтальная, 2 боковые, нижняя камеры · на вехе, наклон до 60°</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/lirtk/lirtk-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">1,3 МБ · 8 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#lirtk" aria-label="Скопировать ссылку на LiRTK"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="licam" data-cat="camera3dgs" data-search="licam licam камеры 3dgs пространственные камеры для 3dgs фотореалистичная 3dgs-съёмка в реальном масштабе · 3 синхронные камеры starlight, 3×12 мп · lidar-slam 40 м, 384 000 точек/сек, ±2 см licam">
+  <div class="card-top"><span class="tag tag-camera3dgs">Камеры 3DGS</span><a class="anchor" href="#licam" aria-label="Ссылка на LiCam">#licam</a></div>
+  <h3 class="card-title">LiCam</h3>
+  <p class="card-desc">Фотореалистичная 3DGS-съёмка в реальном масштабе · 3 синхронные камеры Starlight, 3×12 МП · LiDAR-SLAM 40 м, 384 000 точек/сек, ±2 см</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/licam/licam-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">1,5 МБ · 8 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#licam" aria-label="Скопировать ссылку на LiCam"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="liair-xmini" data-cat="uav" data-search="liair xmini liair бпла lidar воздушные лазерные сканеры серии liair 200 000 точек/сек · 70 м · на бла · полная интеграция с dji mavic 3e/t и matrice 4e/t liair-xmini">
+  <div class="card-top"><span class="tag tag-uav">БПЛА LiDAR</span><a class="anchor" href="#liair-xmini" aria-label="Ссылка на LiAir Xmini">#liair-xmini</a></div>
+  <h3 class="card-title">LiAir Xmini</h3>
+  <p class="card-desc">200 000 точек/сек · 70 м · на БЛА · полная интеграция с DJI Mavic 3E/T и Matrice 4E/T</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/liair/liair-xmini-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">121 КБ · 1 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#liair-xmini" aria-label="Скопировать ссылку на LiAir Xmini"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="liair-x4-plus" data-cat="uav" data-search="liair x4 plus liair бпла lidar воздушные лазерные сканеры серии liair 640 000 точек/сек · 300 м · 3 панорамные и 1 картографическая камера · на бла, в руке, на рюкзаке · полная интеграция с dji matrice 300/350/400 rtk liair-x4-plus">
+  <div class="card-top"><span class="tag tag-uav">БПЛА LiDAR</span><a class="anchor" href="#liair-x4-plus" aria-label="Ссылка на LiAir X4 Plus">#liair-x4-plus</a></div>
+  <h3 class="card-title">LiAir X4 Plus</h3>
+  <p class="card-desc">640 000 точек/сек · 300 м · 3 панорамные и 1 картографическая камера · на БЛА, в руке, на рюкзаке · полная интеграция с DJI Matrice 300/350/400 RTK</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/liair/liair-x4-plus-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">81 КБ · 2 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#liair-x4-plus" aria-label="Скопировать ссылку на LiAir X4 Plus"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="liair-h600" data-cat="uav" data-search="liair h600 liair бпла lidar воздушные лазерные сканеры серии liair 555 000 точек/сек* · 750 м · 1 картографическая камера · на бла · полная интеграция с dji matrice 300/350 rtk liair-h600">
+  <div class="card-top"><span class="tag tag-uav">БПЛА LiDAR</span><a class="anchor" href="#liair-h600" aria-label="Ссылка на LiAir H600">#liair-h600</a></div>
+  <h3 class="card-title">LiAir H600</h3>
+  <p class="card-desc">555 000 точек/сек* · 750 м · 1 картографическая камера · на БЛА · полная интеграция с DJI Matrice 300/350 RTK</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/liair/liair-h600-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">197 КБ · 2 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#liair-h600" aria-label="Скопировать ссылку на LiAir H600"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="liair-h600-pro" data-cat="uav" data-search="liair h600 pro liair бпла lidar воздушные лазерные сканеры серии liair 1 000 000 точек/сек* · 1200 м · 1 картографическая камера · на бла · полная интеграция с dji matrice 300/350/400 rtk liair-h600-pro">
+  <div class="card-top"><span class="tag tag-uav">БПЛА LiDAR</span><a class="anchor" href="#liair-h600-pro" aria-label="Ссылка на LiAir H600 Pro">#liair-h600-pro</a></div>
+  <h3 class="card-title">LiAir H600 Pro</h3>
+  <p class="card-desc">1 000 000 точек/сек* · 1200 м · 1 картографическая камера · на БЛА · полная интеграция с DJI Matrice 300/350/400 RTK</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/liair/liair-h600-pro-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">155 КБ · 2 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#liair-h600-pro" aria-label="Скопировать ссылку на LiAir H600 Pro"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="liair-h800" data-cat="uav" data-search="liair h800 liair бпла lidar воздушные лазерные сканеры серии liair 2 000 000 точек/сек · 1000 м · 1 картографическая камера · на бла · полная интеграция с dji matrice 300/350/400 rtk liair-h800">
+  <div class="card-top"><span class="tag tag-uav">БПЛА LiDAR</span><a class="anchor" href="#liair-h800" aria-label="Ссылка на LiAir H800">#liair-h800</a></div>
+  <h3 class="card-title">LiAir H800</h3>
+  <p class="card-desc">2 000 000 точек/сек · 1000 м · 1 картографическая камера · на БЛА · полная интеграция с DJI Matrice 300/350/400 RTK</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/liair/liair-h800-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">331 КБ · 2 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#liair-h800" aria-label="Скопировать ссылку на LiAir H800"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="limobile-m2" data-cat="mobile" data-search="limobile m2 limobile мобильные сканеры на автомобиль limobile 1 280 000 точек/сек (двойной возврат) · до 300 м · камера ladybug5+, 30 мп · быстросъёмное крепление, 7 углов установки limobile-m2">
+  <div class="card-top"><span class="tag tag-mobile">Мобильные</span><a class="anchor" href="#limobile-m2" aria-label="Ссылка на LiMobile M2">#limobile-m2</a></div>
+  <h3 class="card-title">LiMobile M2</h3>
+  <p class="card-desc">1 280 000 точек/сек (двойной возврат) · до 300 м · камера Ladybug5+, 30 Мп · быстросъёмное крепление, 7 углов установки</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/limobile/limobile-m2-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">107 КБ · 2 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#limobile-m2" aria-label="Скопировать ссылку на LiMobile M2"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="limobile-m2-lite" data-cat="mobile" data-search="limobile m2 lite limobile мобильные сканеры на автомобиль limobile 1 280 000 точек/сек · 300 м (картограф. lidar) / 120 м (slam) · камера 30 мп встроенная · вес всего 6 кг, монтаж в одиночку за 5 минут limobile-m2-lite">
+  <div class="card-top"><span class="tag tag-mobile">Мобильные</span><a class="anchor" href="#limobile-m2-lite" aria-label="Ссылка на LiMobile M2 Lite">#limobile-m2-lite</a></div>
+  <h3 class="card-title">LiMobile M2 Lite</h3>
+  <p class="card-desc">1 280 000 точек/сек · 300 м (картограф. LiDAR) / 120 м (SLAM) · камера 30 Мп встроенная · вес всего 6 кг, монтаж в одиночку за 5 минут</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/limobile/limobile-m2-lite-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">80 КБ · 2 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#limobile-m2-lite" aria-label="Скопировать ссылку на LiMobile M2 Lite"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="limobile-m2-pro" data-cat="mobile" data-search="limobile m2 pro limobile мобильные сканеры на автомобиль limobile до 2 000 000 точек/сек* · до 1500 м* · камера duxcam g2s, 72 мп (*переключаемая частота: выше скорость — меньше дальность, и наоборот) limobile-m2-pro">
+  <div class="card-top"><span class="tag tag-mobile">Мобильные</span><a class="anchor" href="#limobile-m2-pro" aria-label="Ссылка на LiMobile M2 Pro">#limobile-m2-pro</a></div>
+  <h3 class="card-title">LiMobile M2 Pro</h3>
+  <p class="card-desc">до 2 000 000 точек/сек* · до 1500 м* · камера DuxCam G2S, 72 Мп (*переключаемая частота: выше скорость — меньше дальность, и наоборот)</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/limobile/limobile-m2-pro-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">136 КБ · 2 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#limobile-m2-pro" aria-label="Скопировать ссылку на LiMobile M2 Pro"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="limobile-m2-ultra" data-cat="mobile" data-search="limobile m2 ultra limobile мобильные сканеры на автомобиль limobile 1 800 000 точек/сек* · 475 м · камера ladybug5+, 30 мп (*переключаемая частота: выше скорость — меньше дальность, и наоборот) limobile-m2-ultra">
+  <div class="card-top"><span class="tag tag-mobile">Мобильные</span><a class="anchor" href="#limobile-m2-ultra" aria-label="Ссылка на LiMobile M2 Ultra">#limobile-m2-ultra</a></div>
+  <h3 class="card-title">LiMobile M2 Ultra</h3>
+  <p class="card-desc">1 800 000 точек/сек* · 475 м · камера Ladybug5+, 30 Мп (*переключаемая частота: выше скорость — меньше дальность, и наоборот)</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/hardware/limobile/limobile-m2-ultra-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">116 КБ · 2 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#limobile-m2-ultra" aria-label="Скопировать ссылку на LiMobile M2 Ultra"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="lidar360mls" data-cat="software" data-search="lidar360mls lidar360 по программное обеспечение от компании greenvalley интеллектуальная платформа для анализа облаков точек и распознавания объектов с мобильных, рюкзачных и ручных систем лазерного сканирования. lidar360mls">
+  <div class="card-top"><span class="tag tag-software">ПО</span><a class="anchor" href="#lidar360mls" aria-label="Ссылка на LiDAR360MLS">#lidar360mls</a></div>
+  <h3 class="card-title">LiDAR360MLS</h3>
+  <p class="card-desc">Интеллектуальная платформа для анализа облаков точек и распознавания объектов с мобильных, рюкзачных и ручных систем лазерного сканирования.</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/software/lidar360/lidar360mls-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">8,4 МБ · 36 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#lidar360mls" aria-label="Скопировать ссылку на LiDAR360MLS"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="lidar360" data-cat="software" data-search="lidar360 lidar360 по программное обеспечение от компании greenvalley универсальная интеллектуальная платформа для обработки облаков точек и аэрофотоснимков. lidar360">
+  <div class="card-top"><span class="tag tag-software">ПО</span><a class="anchor" href="#lidar360" aria-label="Ссылка на LiDAR360">#lidar360</a></div>
+  <h3 class="card-title">LiDAR360</h3>
+  <p class="card-desc">Универсальная интеллектуальная платформа для обработки облаков точек и аэрофотоснимков.</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/software/lidar360/lidar360-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">3,7 МБ · 9 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#lidar360" aria-label="Скопировать ссылку на LiDAR360"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+<article class="card" id="lipowerline" data-cat="software" data-search="lipowerline lipowerline по программное обеспечение от компании greenvalley lidar-решение для энергетической отрасли: поддержка лэп, подстанций и распределительных сетей. lipowerline">
+  <div class="card-top"><span class="tag tag-software">ПО</span><a class="anchor" href="#lipowerline" aria-label="Ссылка на LiPowerline">#lipowerline</a></div>
+  <h3 class="card-title">LiPowerline</h3>
+  <p class="card-desc">LiDAR-решение для энергетической отрасли: поддержка ЛЭП, подстанций и распределительных сетей.</p>
+  <div class="card-actions">
+    <a class="btn btn-primary" href="https://docs.greenvalley.by/software/lipowerline/lipowerline-ru.pdf" target="_blank" rel="noopener" type="application/pdf"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Скачать PDF</span><span class="btn-meta">202 КБ · 2 стр.</span></a>
+    
+    <button type="button" class="btn btn-ghost copy" data-url="https://docs.greenvalley.by/#lipowerline" aria-label="Скопировать ссылку на LiPowerline"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>Скопировать ссылку</span></button>
+  </div>
+</article>
+  </div>
+  <p class="empty" id="empty">Ничего не найдено. Попробуйте другое название или категорию.</p>
+
+  <section class="samples" id="samples">
+    <h2>Примеры данных</h2>
+    <p>Общая папка «Пример данных» с greenvalley.by на Google Drive: <a href="https://drive.google.com/drive/folders/15qsYtXEiP8K9MveterjAUquBPC2cAZKI?usp=drive_link" target="_blank" rel="noopener">открыть папку</a>. Сейчас в ней есть примеры по моделям:</p>
+    <ul><li><a href="https://drive.google.com/drive/folders/1LKmrGFVkc0GyrGCfV92UuQzWb2ndGP5T" target="_blank" rel="noopener">LiGrip O2 Lite</a> — <a href="#ligrip-o2-lite">карточка модели</a></li><li><a href="https://drive.google.com/drive/folders/1vUZB1MjTmS8w0YZo0fOc8GExlDONgit3" target="_blank" rel="noopener">LiGrip SE RTK</a> — <a href="#ligrip-se-rtk">карточка модели</a></li></ul>
+  </section>
 </main>
-<footer><div class="wrap">Всего 18 PDF, 20,1 МБ. Официальный сайт: <a href="https://greenvalley.by/">greenvalley.by</a> · <a href="/catalog.json">catalog.json</a></div></footer>
+
+<footer class="site"><div class="wrap fgrid">
+  <div>
+    <h2>Контакты</h2>
+    <p>Генеральный дилер GreenValley International в Республике Беларусь</p>
+    <p>ООО &quot;Центр промышленных беспилотных решений &quot;Коптер Бай&quot;</p>
+    <p>Адрес: г. Минск, пр-т Машерова, д. 50, оф. 3Н (пом. 1)</p>
+  </div>
+  <div>
+    <h2>Связаться</h2>
+    <p>Телефон: <a href="tel:+375298520000">+375 29 852 00 00</a></p>
+    <p>Email: <a href="mailto:info@copter.by">info@copter.by</a></p>
+    <p>Telegram: <a href="https://t.me/COP_TER_BY" target="_blank" rel="noopener">@COP_TER_BY</a></p>
+  </div>
+  <div>
+    <h2>Сайты</h2>
+    <p><a href="https://greenvalley.by/">greenvalley.by</a> — оборудование и ПО GreenValley</p>
+    <p><a href="https://copter.by/">copter.by</a> — Коптер Бай</p>
+    <p><a href="/catalog.json">catalog.json</a> — каталог файлов</p>
+  </div>
+</div></footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Скопировано</div>
+
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.card'));
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var q=document.getElementById('q'), counter=document.getElementById('counter'), empty=document.getElementById('empty');
+  var filter='all';
+  var TOTAL={models:18,pdfs:18,size:'20,1',samples:2};
+  function norm(s){return (s||'').toLowerCase().replace(/ё/g,'е').replace(/\s+/g,' ').trim();}
+  function apply(){
+    var t=norm(q.value), shown=0, pdfs=0;
+    cards.forEach(function(c){
+      var ok=(filter==='all'||c.dataset.cat===filter) && (!t||norm(c.dataset.search).indexOf(t)!==-1||norm(c.id).indexOf(t.replace(/\s+/g,'-'))!==-1);
+      c.hidden=!ok;
+      if(ok){shown++;pdfs+=c.querySelectorAll('a[type="application/pdf"]').length;}
+    });
+    empty.classList.toggle('show',shown===0);
+    if(!t&&filter==='all') counter.textContent='Моделей: '+TOTAL.models+' · PDF: '+TOTAL.pdfs+' ('+TOTAL.size+' МБ) · ссылок на примеры данных по моделям: '+TOTAL.samples;
+    else counter.textContent='Показано моделей: '+shown+' из '+TOTAL.models+' · PDF: '+pdfs;
+  }
+  q.addEventListener('input',apply);
+  chips.forEach(function(ch){ch.addEventListener('click',function(){
+    filter=ch.dataset.filter;
+    chips.forEach(function(x){var on=x===ch;x.classList.toggle('active',on);x.setAttribute('aria-pressed',on?'true':'false');});
+    apply();
+  });});
+
+  var toast=document.getElementById('toast'), tt;
+  function showToast(msg){toast.textContent=msg;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show');},1800);}
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);return ok;
+  }
+  document.addEventListener('click',function(ev){
+    var b=ev.target.closest('.copy');if(!b)return;
+    var url=b.dataset.url;
+    if(navigator.clipboard&&window.isSecureContext){
+      navigator.clipboard.writeText(url).then(function(){showToast('Скопировано');},function(){showToast(fallbackCopy(url)?'Скопировано':url);});
+    }else{showToast(fallbackCopy(url)?'Скопировано':url);}
+  });
+
+  function highlight(){
+    var id=decodeURIComponent(location.hash.slice(1));if(!id)return;
+    var el=document.getElementById(id);if(!el||!el.classList.contains('card'))return;
+    if(el.hidden){q.value='';filter='all';chips.forEach(function(x){var on=x.dataset.filter==='all';x.classList.toggle('active',on);x.setAttribute('aria-pressed',on?'true':'false');});apply();}
+    cards.forEach(function(c){c.classList.remove('hl');});
+    void el.offsetWidth;el.classList.add('hl');
+    el.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});
+    setTimeout(function(){el.classList.remove('hl');},2600);
+  }
+  window.addEventListener('hashchange',highlight);
+  if(location.hash){window.addEventListener('load',function(){setTimeout(highlight,50);});}
+})();
+</script>
 </body>
 </html>
