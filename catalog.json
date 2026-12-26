@@ -1,19 +1,19 @@
 {
-  "generated_at_msk": "2026-12-26 17:52 МСК",
+  "generated_at_msk": "2026-12-26 18:07 МСК",
   "site": "https://greenvalley.by",
   "target_base_url": "https://docs.greenvalley.by/",
   "target_note": "Публикация: GitHub Pages (ubuntuuser1986/greenvalley-docs, ветка main, корень), пользовательский домен docs.greenvalley.by; new_url = target_base_url + new_path.",
-  "pipeline": "rebrand contacts Liberation Sans Regular 7.5/8/9 pt + mini logo copter.by on every page; compression without Ghostscript (font-safe image recompress, CMYK not reencoded) + linearize",
+  "pipeline": "rebrand contacts Liberation Sans Regular 7.5/8/9 pt + mini logo copter.by on every page; compression without Ghostscript, images with SMask not downscaled separately from mask; LiGrip SE RTK YuGothicUI text redrawn with embedded Liberation Sans",
   "naming_rule": "<hardware|software>/<линейка>/<модель>-ru.pdf, латиница, kebab-case, без дат и '(1)' — ссылка постоянная, новая ревизия заменяет файл с тем же именем",
   "summary": {
     "files": 18,
     "verified_ok": 18,
     "total_before_bytes": 121073701,
     "total_before_mb": 121.074,
-    "total_after_bytes": 28714314,
-    "total_after_mb": 28.714,
-    "saved_bytes": 92359387,
-    "saved_percent": 76.3,
+    "total_after_bytes": 39426832,
+    "total_after_mb": 39.427,
+    "saved_bytes": 81646869,
+    "saved_percent": 67.4,
     "methods": {
       "rebrand+mini-logo+fontsafe-image-recompress": 18
     },
@@ -25,7 +25,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "gs_text_diff_details": [
         {
@@ -60,8 +61,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/oG6kc9vCd0nZm9MAy2BB",
       "size_before_bytes": 7907588,
       "size_before_mb": 7.908,
-      "size_after_bytes": 1212802,
-      "size_after_mb": 1.213,
+      "size_after_bytes": 1529947,
+      "size_after_mb": 1.53,
       "gs_size_bytes": 936530,
       "gs_text_ok": false,
       "fontsafe_size_bytes": 1397012,
@@ -77,7 +78,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "28ca3de5fa7c1ee7729a97d422eac30ef47cb1bb6804e2acd769739d2c8e44c4",
+      "sha256": "479773228ed73d714a470f37d66783d5b08cb959157ae411e2e5448bfd177110",
       "sha256_original": "e7abe8f4e175e95a6e6ba011b059532f44b733cf7cc4f8c56f1969e40812d1f3",
       "verified": true,
       "old_links": [
@@ -115,7 +116,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiGrip O2 Lite",
       "line": "ligrip",
@@ -124,8 +126,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/Tx008YQuenYxYiIUmvNi",
       "size_before_bytes": 7438594,
       "size_before_mb": 7.439,
-      "size_after_bytes": 1415039,
-      "size_after_mb": 1.415,
+      "size_after_bytes": 3267557,
+      "size_after_mb": 3.268,
       "gs_size_bytes": 1232751,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -141,7 +143,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "5f06208847fd8ff8b7186644547652f1edec8ae2dc50e073af72457d65f6319a",
+      "sha256": "89585a14a4adca36710ff223bda9aac2e3c550ba3c29cc8158fe90f8798aa36a",
       "sha256_original": "480adcc542e9e3cd99608eaff1f217960c4c3b1966e091937771c63585d7b8a4",
       "verified": true,
       "old_links": [
@@ -179,7 +181,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiGrip O2",
       "line": "ligrip",
@@ -188,8 +191,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/trtsze48HkvjkWXTg6eR",
       "size_before_bytes": 578828,
       "size_before_mb": 0.579,
-      "size_after_bytes": 329814,
-      "size_after_mb": 0.33,
+      "size_after_bytes": 414471,
+      "size_after_mb": 0.414,
       "gs_size_bytes": 214837,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -205,7 +208,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "0ae27b8cdddbdb2defc78f250e7b38cadf6e9da65945e3efa9bd5ac2e59114aa",
+      "sha256": "cac081ca84bf59ebe6b8be6c72e4e52c50f4597196e4b2300a1fc05ed5bb379b",
       "sha256_original": "4f747879fdbb4a0b2562189a1db8e4f3bcf88711c660e1dcb5f45a687d57aed1",
       "verified": true,
       "old_links": [
@@ -243,7 +246,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiGrip O2 Pro",
       "line": "ligrip",
@@ -252,8 +256,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/YFSdTlgEm9oVjbUdPdEK",
       "size_before_bytes": 5953367,
       "size_before_mb": 5.953,
-      "size_after_bytes": 1093099,
-      "size_after_mb": 1.093,
+      "size_after_bytes": 1241205,
+      "size_after_mb": 1.241,
       "gs_size_bytes": 904353,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -269,7 +273,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "b91f3f3d4b6cc77a88754adffeb88c59abf945361109683880e3f4fee46d397f",
+      "sha256": "23bca868d36f377e654686ff99d3494d77310cebb047a7bb7ec5192ed6fab257",
       "sha256_original": "083f354c7d82b5493cb7df65b70f3712127553a77f1e9cbdc25d1d31d08e0850",
       "verified": true,
       "old_links": [
@@ -307,7 +311,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiRTK",
       "line": "lirtk",
@@ -316,8 +321,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/G7Mv3GMsVmVHAe317emt",
       "size_before_bytes": 2931755,
       "size_before_mb": 2.932,
-      "size_after_bytes": 860891,
-      "size_after_mb": 0.861,
+      "size_after_bytes": 1001889,
+      "size_after_mb": 1.002,
       "gs_size_bytes": 1295763,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -333,7 +338,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "258b26f33d684cec271626eb4e904667930551a0a58557d21b9f9c3e4a9a84dd",
+      "sha256": "d80698373a9d6cc2d5b25f48a96dab9b6a76c1517693d21f835a9f8733bf136e",
       "sha256_original": "76fa81153bab7463a6e462883674573e442deeae77e658b542a0b95828a489f8",
       "verified": true,
       "old_links": [
@@ -371,7 +376,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiCam",
       "line": "licam",
@@ -380,8 +386,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/wlQTYK8R4jpCYbCMOtME",
       "size_before_bytes": 4666545,
       "size_before_mb": 4.667,
-      "size_after_bytes": 1017563,
-      "size_after_mb": 1.018,
+      "size_after_bytes": 1071579,
+      "size_after_mb": 1.072,
       "gs_size_bytes": 1466238,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -397,7 +403,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "291fbfb275ab77a208c0e745c2ec246ccc5a14614248b829cf9ffbcad565d278",
+      "sha256": "1b856bd2aacad91dbc2b9c65dd91f47a40966c4569a52e6a849f808c4ffebdf1",
       "sha256_original": "dc7b843b35a23bb3bbb5cf28ed872074d91ea36545ab1ff6ecb53dcad7e63762",
       "verified": true,
       "old_links": [
@@ -435,7 +441,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiAir Xmini",
       "line": "liair",
@@ -444,8 +451,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/H117zn4si3Xtz9IBN2tt",
       "size_before_bytes": 827244,
       "size_before_mb": 0.827,
-      "size_after_bytes": 186667,
-      "size_after_mb": 0.187,
+      "size_after_bytes": 357800,
+      "size_after_mb": 0.358,
       "gs_size_bytes": 119428,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -461,7 +468,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "e26938296de9f8c448292437e95864bd6d95d22fdbd28b23e9a3cdeb7ff76d88",
+      "sha256": "15f1023280571aa56a5ce6756bcc157d652b205e61930b8e42d2f029c27461de",
       "sha256_original": "7e868c1fab127b49b9e79d7eca2b7ffb958be4bf9508c39700604106a4221d6e",
       "verified": true,
       "old_links": [
@@ -499,7 +506,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiAir X4 Plus",
       "line": "liair",
@@ -508,8 +516,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/akT13wtr4BvmuJfJON81",
       "size_before_bytes": 439979,
       "size_before_mb": 0.44,
-      "size_after_bytes": 120729,
-      "size_after_mb": 0.121,
+      "size_after_bytes": 187930,
+      "size_after_mb": 0.188,
       "gs_size_bytes": 80512,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -525,7 +533,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "6a1f79f042a6b3bbfaad47127b81b1f1c0a6ece01ddaa49d2bccae4b37983609",
+      "sha256": "1f92b97ae472a878036240b7894a8dbbd10b973d06ae4973d61141f6606bf7a6",
       "sha256_original": "88c697e6c73cc2db1ed6eeb4eb6641574118cc6040958b5f1c77f1ada3b291bd",
       "verified": true,
       "old_links": [
@@ -563,7 +571,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiAir H600",
       "line": "liair",
@@ -572,8 +581,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/LOSQx6ecQyFiv397BJhp",
       "size_before_bytes": 616790,
       "size_before_mb": 0.617,
-      "size_after_bytes": 250641,
-      "size_after_mb": 0.251,
+      "size_after_bytes": 343498,
+      "size_after_mb": 0.343,
       "gs_size_bytes": 195936,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -589,7 +598,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "086925ec94099ecf47683bb6ade66de3abe476b77e7804358f102f6a078be57e",
+      "sha256": "ec2b8350b0a552b7aef387ab0e5bcda00b37c856277854348fd0d4b73a2ec99d",
       "sha256_original": "068747c548a171bca761862dc0f1ccf57fe98e445109b6cc3aaf4ca2c67fcc54",
       "verified": true,
       "old_links": [
@@ -627,7 +636,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiAir H600 Pro",
       "line": "liair",
@@ -636,8 +646,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/E587t2XGKJZzqXM0dTKv",
       "size_before_bytes": 978340,
       "size_before_mb": 0.978,
-      "size_after_bytes": 209417,
-      "size_after_mb": 0.209,
+      "size_after_bytes": 256036,
+      "size_after_mb": 0.256,
       "gs_size_bytes": 154168,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -653,7 +663,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "e72a00901c978c7a6d5fb0e18353844b46dbabef52adfbed6376f6b457c97ae9",
+      "sha256": "c4fdfa62f857b5ed616a1c3e8f4258e3441204624d42aa8bd1bbc3988e74850e",
       "sha256_original": "77b45be60ef71279bbfa319dafb6a12ab3f3f9e29e988a2a501ca87c77bdad22",
       "verified": true,
       "old_links": [
@@ -691,7 +701,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiAir H800",
       "line": "liair",
@@ -700,8 +711,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/qqbY6JN6vmhZOcJI4lUr",
       "size_before_bytes": 2819028,
       "size_before_mb": 2.819,
-      "size_after_bytes": 354965,
-      "size_after_mb": 0.355,
+      "size_after_bytes": 534630,
+      "size_after_mb": 0.535,
       "gs_size_bytes": 330337,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -717,7 +728,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "8fa1a728fed5e46793438e881be89690a48bb7a4355e73c52fc2350be1d90727",
+      "sha256": "a90ed2858b3f1b9be04a990397a87cf4e3dbcde9b54a5bd5ad0d70710efbdfe5",
       "sha256_original": "784e3ae5eec17a0dd21ba32b463f0c97fd6475f7b69dae11cbb6badd21a65ad1",
       "verified": true,
       "old_links": [
@@ -755,7 +766,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiMobile M2",
       "line": "limobile",
@@ -764,8 +776,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/gac8a6zFuxueQq18zT8a",
       "size_before_bytes": 2742522,
       "size_before_mb": 2.743,
-      "size_after_bytes": 163094,
-      "size_after_mb": 0.163,
+      "size_after_bytes": 309622,
+      "size_after_mb": 0.31,
       "gs_size_bytes": 106520,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -781,7 +793,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "bd0362b42f5a9dac966488baa0a32539fad56d7f6e410becfbead38141962ea3",
+      "sha256": "fb919b35bfe53c52bafe93d54510904873c3b8b72eda79f4264c3a4ced14e80a",
       "sha256_original": "a316a050b624bf745cceff84be2a603efb10750c0a806287cd9549fe13a6ca5e",
       "verified": true,
       "old_links": [
@@ -819,7 +831,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiMobile M2 Lite",
       "line": "limobile",
@@ -828,8 +841,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/DloczvtyL6yQz3gCn8q6",
       "size_before_bytes": 178931,
       "size_before_mb": 0.179,
-      "size_after_bytes": 159305,
-      "size_after_mb": 0.159,
+      "size_after_bytes": 202618,
+      "size_after_mb": 0.203,
       "gs_size_bytes": 77887,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -845,7 +858,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0045,
-      "sha256": "67ad983af23d1cf4defc9f56bf2264e1b3f558f86bdcd3aa51029229cced601b",
+      "sha256": "77087584f94adbb851b159fca1455a6c57eb493d57d60423b7a4148a358c0880",
       "sha256_original": "44b8cf4ecb8178bd365041f7c0de88edd076e4e837b53af64e07c77804e5edc4",
       "verified": true,
       "old_links": [
@@ -883,7 +896,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiMobile M2 Pro",
       "line": "limobile",
@@ -892,8 +906,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/pOGJZuNvRhGmAAvfWzvy",
       "size_before_bytes": 4594002,
       "size_before_mb": 4.594,
-      "size_after_bytes": 200586,
-      "size_after_mb": 0.201,
+      "size_after_bytes": 555959,
+      "size_after_mb": 0.556,
       "gs_size_bytes": 135165,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -909,7 +923,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "7e9b9c089f54129c03ba622f5824a5e31845a49a49b88822cacf4de94a80745f",
+      "sha256": "98c7f54ec7624ceab02ed3e75d6fd3f03353e300cccb2e08dd62ad7fef2baed7",
       "sha256_original": "78c9f9269c20cc9138e263eb4094218cd9bd73e6ad557cdd648f2ff86db122d6",
       "verified": true,
       "old_links": [
@@ -947,7 +961,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiMobile M2 Ultra",
       "line": "limobile",
@@ -956,8 +971,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/9pJV2kZH063rY1mQQXlz",
       "size_before_bytes": 3519010,
       "size_before_mb": 3.519,
-      "size_after_bytes": 187126,
-      "size_after_mb": 0.187,
+      "size_after_bytes": 242368,
+      "size_after_mb": 0.242,
       "gs_size_bytes": 115090,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -973,7 +988,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "f6aede280e6a8539177bd3f286a6a349500fa33a92759356fb620483ee91ce5b",
+      "sha256": "77a863038c1ab738cdd0a931b90a3452eb3fdd4d92a3f0fc1a7a58011238fa90",
       "sha256_original": "f8ac70c574d219d1f3a869d0f06f14a7a580f9234a005cf70093c4694c628afe",
       "verified": true,
       "old_links": [
@@ -1011,7 +1026,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiDAR360MLS",
       "line": "lidar360",
@@ -1020,8 +1036,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/aH32mKiFfiS8yYeeR20B",
       "size_before_bytes": 54981410,
       "size_before_mb": 54.981,
-      "size_after_bytes": 6757568,
-      "size_after_mb": 6.758,
+      "size_after_bytes": 13520211,
+      "size_after_mb": 13.52,
       "gs_size_bytes": 8344166,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -1037,7 +1053,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "4d09019c51a339ffeb3872d0d5241544cb9b02044171fc34d865e5942b1bf188",
+      "sha256": "388b980756bdba94c70b9907e5736773313d45f1163f0908bcc61db02c447da7",
       "sha256_original": "8c4e2349ee0a78d989f037ef9f6062fc9118455c64b69cbc15d9c0a4f456f7f5",
       "verified": true,
       "old_links": [
@@ -1075,7 +1091,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiDAR360",
       "line": "lidar360",
@@ -1084,8 +1101,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/1Mwt32157mZYXybUkp2c",
       "size_before_bytes": 15902357,
       "size_before_mb": 15.902,
-      "size_after_bytes": 13958957,
-      "size_after_mb": 13.959,
+      "size_after_bytes": 13983898,
+      "size_after_mb": 13.984,
       "gs_size_bytes": 3701929,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -1101,7 +1118,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "6b5ee89952a890ff20244625491abbd15e7e955196d753af7797faa46a424165",
+      "sha256": "b5a9c9daf4d8f282f7f02554cf702a6e3ac29e51831f585832dd6ebab06a676b",
       "sha256_original": "54ad2cea2b1b072393ce1e5e41347586cdf43e3e414674b391ba8a7478f63d4c",
       "verified": true,
       "old_links": [
@@ -1139,7 +1156,8 @@
       "errors": [],
       "warnings": [],
       "notes": [
-        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript"
+        "26.12.2026: контакты ООО «Коптер Бай», Liberation Sans Regular; мини-логотип copter.by на каждой странице; сжатие без Ghostscript",
+        "26.12.2026: мини-логотип сохранён без уменьшения маски (SMask того же размера); в LiGrip SE RTK восстановлен текст невстроенного YuGothicUI"
       ],
       "model": "LiPowerline",
       "line": "lipowerline",
@@ -1148,8 +1166,8 @@
       "original_url": "https://bitrix24public.com/copterby.bitrix24.by/doc/4FfSuUTyVc6vT4tE0qDC",
       "size_before_bytes": 3997411,
       "size_before_mb": 3.997,
-      "size_after_bytes": 236051,
-      "size_after_mb": 0.236,
+      "size_after_bytes": 405614,
+      "size_after_mb": 0.406,
       "gs_size_bytes": 201640,
       "gs_text_ok": true,
       "fontsafe_size_bytes": null,
@@ -1165,7 +1183,7 @@
       "preview_ok": true,
       "text_check_ok": true,
       "text_max_diff_ratio": 0.0,
-      "sha256": "dacfeb1bfffcd6a6361294783876499942173bc3a418b304522a186548d15473",
+      "sha256": "569fe6c24d86c79f9203a56445820962e67ae8e0b60ad2ea98511a00fbd04541",
       "sha256_original": "af709e7436274f3a17ad194a89cfb09de1f0f5e30dbf12fa9dd91a6f6f38d819",
       "verified": true,
       "old_links": [
@@ -1286,7 +1304,7 @@
           "title": "LiGrip SE RTK",
           "path": "hardware/ligrip/ligrip-se-rtk-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/ligrip/ligrip-se-rtk-ru.pdf",
-          "size_bytes": 1415221,
+          "size_bytes": 1529947,
           "pages": 7,
           "lang": "ru"
         }
@@ -1314,7 +1332,7 @@
           "title": "LiGrip O2 Lite",
           "path": "hardware/ligrip/ligrip-o2-lite-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/ligrip/ligrip-o2-lite-ru.pdf",
-          "size_bytes": 1238779,
+          "size_bytes": 3267557,
           "pages": 12,
           "lang": "ru"
         }
@@ -1342,7 +1360,7 @@
           "title": "LiGrip O2",
           "path": "hardware/ligrip/ligrip-o2-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/ligrip/ligrip-o2-ru.pdf",
-          "size_bytes": 218641,
+          "size_bytes": 414471,
           "pages": 2,
           "lang": "ru"
         }
@@ -1362,7 +1380,7 @@
           "title": "LiGrip O2 Pro",
           "path": "hardware/ligrip/ligrip-o2-pro-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/ligrip/ligrip-o2-pro-ru.pdf",
-          "size_bytes": 907698,
+          "size_bytes": 1241205,
           "pages": 12,
           "lang": "ru"
         }
@@ -1382,7 +1400,7 @@
           "title": "LiRTK",
           "path": "hardware/lirtk/lirtk-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/lirtk/lirtk-ru.pdf",
-          "size_bytes": 1298403,
+          "size_bytes": 1001889,
           "pages": 8,
           "lang": "ru"
         }
@@ -1402,7 +1420,7 @@
           "title": "LiCam",
           "path": "hardware/licam/licam-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/licam/licam-ru.pdf",
-          "size_bytes": 1467242,
+          "size_bytes": 1071579,
           "pages": 8,
           "lang": "ru"
         }
@@ -1422,7 +1440,7 @@
           "title": "LiAir Xmini",
           "path": "hardware/liair/liair-xmini-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/liair/liair-xmini-ru.pdf",
-          "size_bytes": 120778,
+          "size_bytes": 357800,
           "pages": 1,
           "lang": "ru"
         }
@@ -1442,7 +1460,7 @@
           "title": "LiAir X4 Plus",
           "path": "hardware/liair/liair-x4-plus-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/liair/liair-x4-plus-ru.pdf",
-          "size_bytes": 81229,
+          "size_bytes": 187930,
           "pages": 2,
           "lang": "ru"
         }
@@ -1462,7 +1480,7 @@
           "title": "LiAir H600",
           "path": "hardware/liair/liair-h600-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/liair/liair-h600-ru.pdf",
-          "size_bytes": 197285,
+          "size_bytes": 343498,
           "pages": 2,
           "lang": "ru"
         }
@@ -1482,7 +1500,7 @@
           "title": "LiAir H600 Pro",
           "path": "hardware/liair/liair-h600-pro-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/liair/liair-h600-pro-ru.pdf",
-          "size_bytes": 154819,
+          "size_bytes": 256036,
           "pages": 2,
           "lang": "ru"
         }
@@ -1502,7 +1520,7 @@
           "title": "LiAir H800",
           "path": "hardware/liair/liair-h800-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/liair/liair-h800-ru.pdf",
-          "size_bytes": 331003,
+          "size_bytes": 534630,
           "pages": 2,
           "lang": "ru"
         }
@@ -1522,7 +1540,7 @@
           "title": "LiMobile M2",
           "path": "hardware/limobile/limobile-m2-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/limobile/limobile-m2-ru.pdf",
-          "size_bytes": 107188,
+          "size_bytes": 309622,
           "pages": 2,
           "lang": "ru"
         }
@@ -1542,7 +1560,7 @@
           "title": "LiMobile M2 Lite",
           "path": "hardware/limobile/limobile-m2-lite-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/limobile/limobile-m2-lite-ru.pdf",
-          "size_bytes": 79716,
+          "size_bytes": 202618,
           "pages": 2,
           "lang": "ru"
         }
@@ -1562,7 +1580,7 @@
           "title": "LiMobile M2 Pro",
           "path": "hardware/limobile/limobile-m2-pro-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/limobile/limobile-m2-pro-ru.pdf",
-          "size_bytes": 135852,
+          "size_bytes": 555959,
           "pages": 2,
           "lang": "ru"
         }
@@ -1582,7 +1600,7 @@
           "title": "LiMobile M2 Ultra",
           "path": "hardware/limobile/limobile-m2-ultra-ru.pdf",
           "url": "https://docs.greenvalley.by/hardware/limobile/limobile-m2-ultra-ru.pdf",
-          "size_bytes": 115740,
+          "size_bytes": 242368,
           "pages": 2,
           "lang": "ru"
         }
@@ -1602,7 +1620,7 @@
           "title": "LiDAR360MLS",
           "path": "software/lidar360/lidar360mls-ru.pdf",
           "url": "https://docs.greenvalley.by/software/lidar360/lidar360mls-ru.pdf",
-          "size_bytes": 8353012,
+          "size_bytes": 13520211,
           "pages": 36,
           "lang": "ru"
         }
@@ -1622,7 +1640,7 @@
           "title": "LiDAR360",
           "path": "software/lidar360/lidar360-ru.pdf",
           "url": "https://docs.greenvalley.by/software/lidar360/lidar360-ru.pdf",
-          "size_bytes": 3706248,
+          "size_bytes": 13983898,
           "pages": 9,
           "lang": "ru"
         }
@@ -1642,7 +1660,7 @@
           "title": "LiPowerline",
           "path": "software/lipowerline/lipowerline-ru.pdf",
           "url": "https://docs.greenvalley.by/software/lipowerline/lipowerline-ru.pdf",
-          "size_bytes": 202390,
+          "size_bytes": 405614,
           "pages": 2,
           "lang": "ru"
         }
