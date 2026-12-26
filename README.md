@@ -3,7 +3,8 @@
 Статический каталог PDF для сайта [greenvalley.by](https://greenvalley.by/), опубликованный на GitHub Pages:
 **https://docs.greenvalley.by/**
 
-- Источник Pages: ветка `main`, корень `/`.
+- Источник публикации: ветка `main`. Workflow `.github/workflows/pages.yml` собирает сайт и кладёт готовые файлы в ветку `gh-pages` (корень). GitHub Pages должен быть включён на ветке `gh-pages`, каталог `/`.
+- PDF, `favicon.ico` и `apple-touch-icon.png` хранятся в `main` в `.encoded/` как base64 и декодируются при сборке (`scripts/decode_site.py`), потому что загрузка через API передаёт только текст. В `gh-pages` лежат уже настоящие бинарные файлы.
 - `CNAME` — пользовательский домен `docs.greenvalley.by`.
 - `.nojekyll` — файлы отдаются как есть, без обработки Jekyll.
 - `index.html` — страница каталога со ссылками на все PDF.
