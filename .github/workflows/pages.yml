@@ -20,6 +20,8 @@ jobs:
       - name: Собрать сайт и декодировать PDF
         run: python3 scripts/decode_site.py
       - name: Опубликовать собранный сайт в ветку gh-pages
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           cd _site
